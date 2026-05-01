@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Document</title>
+<style>
+  body {
+    background: linear-gradient(45deg, #040041, #7c65e2, #015779);
+    background-size: 400% 400%;
+    animation: gradient-animation 6s ease infinite;
+    min-height: 100vh;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px;
+  }
+
+  @keyframes gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+ .content-wrapper {
+  display: flex;
+  align-items: flex-start; /* نغيرها إلى center لتوسيط النص مع الصورة عمودياً */
+  justify-content: space-between;
+  max-width: 900px;
+  margin-top: 40px;
+  gap: 20px; /* مسافة بين النص والصورة */
+}
+
+.limited-text {
+  flex: 1; /* تاخذ كل المساحة المتبقية */
+  text-align: left;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+
+
+  a.back-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00bcd4;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #00fff7;
+    font-weight: bold;
+    margin: 20px 0 0 0;
+  }
+</style>
+</head>
+<body>
+
+  <a href="oooo.html" class="back-btn">back</a>
+
+  <h1>Last of us</h1>
+  <p>The Story of The Last of Us</p>
+
+  <div class="content-wrapper">
+    <div class="limited-text">
+      In a post-apocalyptic world, a deadly fungal outbreak has ravaged humanity, turning infected people into aggressive, zombie-like creatures. In the early chaos of the outbreak, Joel, the main character, tragically loses his young daughter — an event that leaves him emotionally shattered.
+
+      Twenty years later, society has collapsed, and Joel now survives in a militarized quarantine zone, working as a smuggler. He is given a mission: to escort a teenage girl named Ellie across the United States to a rebel group called the Fireflies. Ellie is no ordinary girl — she is immune to the infection, and may be the key to developing a cure.
+
+      Together, Joel and Ellie embark on a perilous journey across a devastated America, facing infected monsters, violent raiders, and desperate survivors. Although Joel is emotionally distant at first, he gradually forms a strong bond with Ellie — a connection that reminds him of the daughter he lost.
+
+      Eventually, they reach the Fireflies, where Joel learns that creating a cure requires sacrificing Ellie’s life. Unable to bear losing another loved one, Joel chooses to rescue Ellie, killing the scientists and escaping with her.
+
+      He later lies to Ellie, telling her the Fireflies had already given up on finding a cure.
+
+      The story ends with Ellie asking Joel if he’s telling the truth — and Joel replies, “I swear.”
+    </div>
+
+    
+  </div>
+
+  <div id="">
+
+  </div>
+</body>
+</html>
